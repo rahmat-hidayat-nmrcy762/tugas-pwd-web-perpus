@@ -1,0 +1,282 @@
+/* ==============================
+   HALAMAN DETAIL BUKU
+============================== */
+
+.detail-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 55px 35px 75px;
+    min-height: 75vh;
+}
+
+/* TOMBOL KEMBALI */
+
+.kembali {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+    color: #214e3f;
+    font-size: 15px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.kembali:hover {
+    color: #8f101c;
+    transform: translateX(-3px);
+}
+
+/* CONTAINER DETAIL */
+
+.detail-buku {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 50px;
+
+    padding: 35px;
+    background: #ffffff;
+
+    border: 1px solid #eaeaea;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.035);
+}
+
+/* COVER BUKU */
+
+.detail-cover {
+    width: 100%;
+    min-height: 400px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+    background: #f7f7f7;
+    border-radius: 5px;
+}
+
+.detail-cover img {
+    display: block;
+    width: 100%;
+    max-width: 240px;
+    height: 350px;
+
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.detail-cover img:hover {
+    transform: scale(1.03);
+}
+
+/* INFORMASI BUKU */
+
+.detail-info {
+    min-width: 0;
+    padding: 0;
+}
+
+.detail-info .kode {
+    display: inline-block;
+    margin-bottom: 2px;
+
+    color: #214e3f;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.detail-info h2 {
+    margin: 12px 0 20px;
+
+    color: #292929;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.detail-info p {
+    margin-bottom: 13px;
+
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.detail-info p strong {
+    color: #454545;
+    font-weight: 600;
+}
+
+/* PEMISAH DESKRIPSI */
+
+.detail-info hr {
+    margin: 20px 0 15px;
+    border: none;
+    border-top: 1px solid #dddddd;
+}
+
+.detail-info h3 {
+    margin-bottom: 8px;
+    color: #292929;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+/* TOMBOL PEMINJAMAN */
+
+.detail-info .tombol-pinjam {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    margin-top: 20px;
+    padding: 13px 24px;
+
+    background: #214e3f;
+    color: #ffffff;
+
+    border: 1px solid #214e3f;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.detail-info .tombol-pinjam:hover {
+    background: #a80f1e;
+    border-color: #a80f1e;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(201, 21, 37, 0.18);
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px 20px;
+    background: #252525;
+    color: #ffffff;
+    text-align: center;
+}
+
+footer h3 {
+    margin-bottom: 8px;
+    font-size: 19px;
+}
+
+footer p {
+    color: #cccccc;
+    font-size: 13px;
+}
+
+/* ==============================
+   RESPONSIVE TABLET
+============================== */
+
+@media (max-width: 900px) {
+
+    .detail-container {
+        padding: 40px 25px 60px;
+    }
+
+    .detail-buku {
+        grid-template-columns: 240px minmax(0, 1fr);
+        gap: 30px;
+        padding: 25px;
+    }
+
+    .detail-cover {
+        min-height: 350px;
+    }
+
+    .detail-cover img {
+        height: 300px;
+    }
+
+    .detail-info h2 {
+        font-size: 25px;
+    }
+}
+
+/* ==============================
+   RESPONSIVE HANDPHONE
+============================== */
+
+@media (max-width: 600px) {
+
+    .detail-container {
+        padding: 30px 18px 45px;
+    }
+
+    .detail-buku {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 18px;
+    }
+
+    .detail-cover {
+        min-height: 300px;
+        padding: 20px;
+    }
+
+    .detail-cover img {
+        height: 260px;
+        max-width: 190px;
+    }
+
+    .detail-info h2 {
+        font-size: 23px;
+    }
+
+    .detail-info .kode {
+        font-size: 13px;
+    }
+
+    .detail-info p {
+        font-size: 14px;
+    }
+
+    .detail-info h3 {
+        font-size: 18px;
+    }
+
+    .detail-info .tombol-pinjam {
+        width: 100%;
+        padding: 13px;
+    }
+}
+
+/* HP KECIL */
+
+@media (max-width: 380px) {
+
+    .detail-container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .detail-buku {
+        padding: 14px;
+    }
+
+    .detail-info h2 {
+        font-size: 21px;
+    }
+}
+
+.detail-container>p {
+    margin-bottom: 20px;
+}
+
+.detail-container>p a {
+    color: #214e3f;
+}

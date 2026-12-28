@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f0e6;
+    color: #1e2a26;
+}
+
+/* ===== Menu samping ===== */
+.sidebar {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 232px;
+    padding: 28px 0;
+    background: #1e2a26;
+    color: #fff;
+    border-right: 4px solid #b8862f;
+}
+
+.sidebar h1 {
+    padding: 0 24px;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.sidebar .peran {
+    display: block;
+    margin: 6px 24px 26px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #3a4a43;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #c9a45c;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 24px;
+    font-size: 14px;
+    color: #c8d0cb;
+    text-decoration: none;
+    border-left: 3px solid transparent;
+}
+
+.sidebar a:hover {
+    color: #fff;
+    background: #26362f;
+}
+
+.sidebar a.aktif {
+    color: #fff;
+    background: #26362f;
+    border-left-color: #b8862f;
+}
+
+.sidebar .garis {
+    margin: 14px 24px;
+    border-top: 1px solid #3a4a43;
+}
+
+/* ===== Isi halaman ===== */
+.isi-admin {
+    margin-left: 232px;
+    padding: 36px 44px;
+}
+
+.isi-admin>h2 {
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #214e3f;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 26px;
+    color: #214e3f;
+}
+
+/* ===== Ringkasan: satu strip bersekat ===== */
+.statistik {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+    background: #fff;
+    border: 1px solid #d9d0bb;
+}
+
+.kartu {
+    flex: 1 1 160px;
+    padding: 20px 24px;
+    border-right: 1px solid #d9d0bb;
+}
+
+.kartu:last-child {
+    border-right: none;
+}
+
+.kartu span {
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #7a7466;
+}
+
+.kartu strong {
+    display: block;
+    margin-top: 8px;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 34px;
+    font-weight: 600;
+    color: #214e3f;
+}
+
+/* ===== Formulir ===== */
+.form-box {
+    max-width: 560px;
+    padding: 28px 30px;
+    background: #fff;
+    border: 1px solid #d9d0bb;
+}
+
+.form-box h2 {
+    margin-bottom: 20px;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 20px;
+    color: #214e3f;
+}
+
+.form-box label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #5b564a;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    width: 100%;
+    margin-bottom: 18px;
+    padding: 10px 12px;
+    border: 1px solid #cfc6b2;
+    border-radius: 2px;
+    background: #fffdf8;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.form-box input:focus,
+.form-box select:focus,
+.form-box textarea:focus {
+    outline: none;
+    border-color: #214e3f;
+    background: #fff;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 2px;
+    background: #214e3f;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.pesan {
+    margin-bottom: 16px;
+    padding: 10px 14px;
+    background: #f3e7c9;
+    border-left: 3px solid #b8862f;
+    color: #5c4513;
+    font-size: 14px;
+}
+
+/* ===== Tabel ===== */
+.riwayat {
+    background: #fff;
+    border: 1px solid #d9d0bb;
+    overflow-x: auto;
+}
+
+.riwayat table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.riwayat th {
+    padding: 12px 14px;
+    background: #ece5d3;
+    border-bottom: 2px solid #b8862f;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    text-align: left;
+    color: #3d4a44;
+}
+
+.riwayat td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #ebe4d2;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.riwayat tr:nth-child(even) td {
+    background: #fbf8f1;
+}
+
+.riwayat button {
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.riwayat td,
+.riwayat th {
+    white-space: nowrap;
+}
+
+.riwayat td:nth-child(4) {
+    white-space: normal;
+    min-width: 160px;
+}
+
+.riwayat td span[style*="color"] {
+    color: #a33a2a !important;
+    font-weight: bold;
+}
+
+/* Kolom aksi */
+.riwayat td:last-child {
+    white-space: nowrap;
+}
+
+.riwayat td form {
+    display: inline-block;
+    margin: 0;
+    vertical-align: middle;
+}
+
+.riwayat td a {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 6px 14px;
+    border: 1px solid #214e3f;
+    border-radius: 2px;
+    background: #fff;
+    color: #214e3f !important;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    vertical-align: middle;
+}
+
+.riwayat td a:hover {
+    background: #214e3f;
+    color: #fff !important;
+}
+
+.riwayat td form button {
+    padding: 7px 14px;
+    border: 1px solid #a33a2a;
+    background: #fff;
+    color: #a33a2a;
+    font-weight: bold;
+}
+
+.riwayat td form button:hover {
+    background: #a33a2a;
+    color: #fff;
+}
+
+.form-box>a {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 10px 22px;
+    border: 1px solid #214e3f;
+    border-radius: 2px;
+    background: #fff;
+    color: #214e3f !important;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.form-box>a:hover {
+    background: #214e3f;
+    color: #fff !important;
+}
+
+@media (max-width: 800px) {
+    .sidebar {
+        position: static;
+        width: 100%;
+        border-right: none;
+        border-bottom: 4px solid #b8862f;
+    }
+
+    .isi-admin {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .kartu {
+        border-right: none;
+        border-bottom: 1px solid #d9d0bb;
+    }
+
+    .kartu:last-child {
+        border-bottom: none;
+    }
+}
